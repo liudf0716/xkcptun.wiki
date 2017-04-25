@@ -20,7 +20,7 @@ nginx version: nginx/1.10.2
 国内比较优质的IDC机房， kcp的server端采用的是xkcptun的xkcp_server
 
 
-### client端环境一（）
+### client端环境一
 
 ```
 uname -r
