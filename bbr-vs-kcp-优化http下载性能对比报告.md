@@ -98,5 +98,7 @@ http服务器上有一个ubuntu.iso文件，客户端使用wget直接下载该�
 
 本次测试没有提交cubic下的测试结果，在client一的情况下cubic的下载速率基本与kcp差不多，但波动比较大，xkcptun和bbr环境下，下载速率bbr完胜，下载稳定性上bbr略优于xkcptun，但基本差不多。
 
-在client二情况下，基本xkcptun完胜bbr，bbr既无速率，也无稳定性可言，原因大家明白的。
+在client二情况下，基本xkcptun完胜bbr，bbr既无速率，也无稳定性可言，原因大家明白的。但如果我们将这种网络环境理解为比较糟糕的网络环境下，会发现，kcp受到的影响会很小，在这种场景下，kcp完胜bbr。
+
+
 
